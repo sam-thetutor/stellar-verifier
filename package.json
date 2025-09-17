@@ -1,6 +1,6 @@
 {
   "name": "stella-verifier-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official SDK for STELLA Reward transaction verification and app management",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -68,8 +68,7 @@
     }
   },
   "dependencies": {
-    "uuid": "^10.0.0",
-    "node-fetch": "^3.3.2"
+    "uuid": "^10.0.0"
   },
   "devDependencies": {
     "@types/uuid": "^10.0.0",
@@ -85,6 +84,6 @@
     "@typescript-eslint/parser": "^6.0.0"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=18.0.0"
   }
 }

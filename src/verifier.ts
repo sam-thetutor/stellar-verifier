@@ -552,21 +552,8 @@ export class StellaVerifier {
     }
 
     try {
-      // Use appropriate fetch based on environment
-      let response: any;
-      
-      if (typeof window !== 'undefined') {
-        // Browser environment
-        response = await window.fetch(url, requestOptions);
-      } else {
-        // Node.js environment - use dynamic import
-        const { default: fetch } = await import('node-fetch');
-        response = await fetch(url, {
-          method: requestOptions.method || 'GET',
-          headers: requestOptions.headers as any,
-          body: requestOptions.body as string
-        });
-      }
+      // Use native fetch API (available in browsers and Node.js 18+)
+      const response = await fetch(url, requestOptions);
 
       if (this.config.debug) {
         console.log('📥 Response:', {
